@@ -1,36 +1,197 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# KoinX Tax Loss Harvesting Assignment
 
-## Getting Started
+A responsive **Tax Loss Harvesting** web application built as part of the KoinX Frontend Internship assignment.
 
-First, run the development server:
+The application allows users to simulate tax loss harvesting by selecting crypto holdings and instantly viewing updated post-harvesting capital gains along with estimated savings.
+
+---
+
+## Live Demo
+
+```txt
+https://koinx-tax-harvesting-zeta.vercel.app/
+```
+---
+
+## GitHub Repository
+
+```txt
+https://github.com/Apoorva-22/koinx-tax-harvesting
+```
+
+---
+
+## Tech Stack
+
+- Next.js 16
+- React
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
+
+---
+
+## Features
+
+### Capital Gains Summary
+
+Displays:
+
+### Pre Harvesting
+
+- Short-Term profits
+- Short-Term losses
+- Net short-term gains
+- Long-Term profits
+- Long-Term losses
+- Net long-term gains
+- Realised capital gains
+
+### After Harvesting
+
+Updates instantly based on selected holdings:
+
+- Short-Term gains/losses
+- Long-Term gains/losses
+- Realised capital gains
+- Estimated tax savings
+
+---
+
+## Holdings Table
+
+Displays:
+
+- Asset logo
+- Asset name
+- Symbol
+- Total holdings
+- Average buy price
+- Current price
+- Short-term gain
+- Long-term gain
+- Amount to sell
+
+---
+
+## Selection Controls
+
+- Individual row selection
+- Select all / deselect all
+- Real-time recalculation
+
+---
+
+## Responsive Design
+
+Works across:
+
+- Desktop
+- Tablet
+- Mobile
+
+---
+
+## Mock APIs
+
+Mocked locally inside the project.
+
+### Holdings
+
+```txt
+src/mock/holdings.ts
+```
+
+### Capital Gains
+
+```txt
+src/mock/api.ts
+```
+
+---
+
+## Folder Structure
+
+```txt
+src
+├── app
+├── components
+│   ├── dashboard
+│   └── shared
+├── hooks
+├── lib
+├── mock
+└── types
+```
+
+---
+
+## Local Setup
+
+Clone repo:
+
+```bash
+git clone <repo-url>
+cd koinx-tax-harvesting
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run locally:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Build production:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Open:
 
-## Learn More
+```txt
+http://localhost:3000
+```
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Assumptions
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- APIs are mocked locally.
+- Amount to sell equals total holdings when selected.
+- Capital gains update instantly on selection.
+- Estimated tax savings appears only when post-harvesting realised gains are lower than pre-harvesting.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Build Verification
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Production build passes successfully.
+
+```bash
+npm run build
+```
+
+---
+
+## Deliverables Completed
+
+- Responsive UI
+- Tax summary cards
+- Holdings table
+- Checkbox selection
+- Dynamic harvesting calculation
+- Mock APIs
+- Deployment on Vercel
+
+---
+
+## Author
+
+Apoorva Sharma
