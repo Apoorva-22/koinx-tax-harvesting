@@ -116,12 +116,14 @@ src/mock/api.ts
 src
 ├── app
 ├── components
-│   ├── dashboard
-│   └── shared
+│   └── dashboard
 ├── hooks
 ├── lib
 ├── mock
 └── types
+
+components
+└── ui
 ```
 
 ---
@@ -131,7 +133,7 @@ src
 Clone repo:
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/Apoorva-22/koinx-tax-harvesting.git
 cd koinx-tax-harvesting
 ```
 
